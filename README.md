@@ -139,27 +139,11 @@ petcare/
 └── README.md                         # This file
 ```
 
-## 🔧 Configuration
-
-### Database Configuration
-The application uses Flyway for database migrations. All schema changes are versioned in `src/main/resources/db/migration/`.
-
-### PayPal Integration
-Configure PayPal sandbox credentials in `application.properties`:
-```properties
-paypal.client.id=your_paypal_client_id
-paypal.client.secret=your_paypal_client_secret
-paypal.mode=sandbox
-```
-
-### File Upload Configuration
-Images are stored in the `uploads/` directory and served via static file serving.
-
 ## 🎨 UI/UX Features
 
 - **Pet-Themed Design**: Paw prints, pet emojis, and warm color schemes
 - **Purple-Pink Gradient Theme**: Consistent branding throughout
-- **Responsive Design**: Works on desktop, tablet, and mobile
+- **Responsive Design**: Works on desktop
 - **Smooth Animations**: Hover effects and transitions
 - **Loading States**: User-friendly loading indicators
 - **Error Handling**: Comprehensive error messages and fallbacks
@@ -215,25 +199,6 @@ cd petcare-frontend/petcare-frontend
 npm test
 ```
 
-## 🚀 Deployment
-
-### Backend Deployment
-1. Build the application:
-   ```bash
-   ./mvnw clean package
-   ```
-2. Run the JAR file:
-   ```bash
-   java -jar target/petcare-0.0.1-SNAPSHOT.jar
-   ```
-
-### Frontend Deployment
-1. Build for production:
-   ```bash
-   npm run build
-   ```
-2. Serve the build folder using a web server
-
 
 ## 🐛 Troubleshooting
 
@@ -278,4 +243,5 @@ For support and questions:
 ---
 
 
-**Built with ❤️ for pet lovers everywhere! 🐾**
+**Built with ❤️ for pet lovers! 🐾**
+
